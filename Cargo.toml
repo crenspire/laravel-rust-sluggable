@@ -1,0 +1,22 @@
+[package]
+name = "crenspire-sluggable"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-sluggable"
+description = "Unique URL slugs for Laravel Rust models: generated from columns on create and update, with separators, maximum lengths, ASCII transliteration, and scoped -2 suffixes."
+keywords = ["laravel", "slug", "sluggable", "url", "model"]
+categories = ["web-programming", "database"]
+readme = "README.md"
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_sluggable"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
