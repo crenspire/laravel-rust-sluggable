@@ -54,7 +54,7 @@
 //! | `SLUGGABLE_MAX_LENGTH` | `250` | Most characters in a slug, suffix included. `0` means no limit. |
 //! | `SLUGGABLE_ASCII` | `true` | Transliterate with `Str::ascii`, so `Café` becomes `cafe`. |
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
